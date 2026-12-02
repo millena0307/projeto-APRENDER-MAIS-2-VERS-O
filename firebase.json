@@ -1,0 +1,11 @@
+﻿{
+    "hosting":  {
+                    "ignore":  [
+                                   "firebase.json",
+                                   "**/.*",
+                                   "**/node_modules/**"
+                               ],
+                    "site":  "aprender-mais-c429b",
+                    "public":  "site_original"
+                }
+}
